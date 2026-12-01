@@ -5,7 +5,7 @@ I run [Hack Dance](https://www.hack.dance), where I design and build AI products
 ## Start here
 
 - **[hack](https://github.com/hack-dance/hack)** — run a whole project per branch or worktree without juggling ports.
-- **[fclt](https://github.com/hack-dance/fclt)** — keep skills and MCP configuration in order across coding agents.
+- **[fclt](https://github.com/hack-dance/fclt)** — inspect skills and MCP servers across coding agents, record what gets in their way, and review improvements.
 - **[Instructor JS](https://github.com/567-labs/instructor-js)** — get typed, schema-validated data back from language models.
 - **[island-ai](https://github.com/hack-dance/island-ai)** and **[schema-stream](https://github.com/hack-dance/schema-stream)** — build interfaces that can use structured model output before the stream finishes.
 
