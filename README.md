@@ -4,14 +4,14 @@ I run [Hack Dance](https://www.hack.dance), where I design and build AI products
 
 ## Start here
 
-- **[hack](https://github.com/hack-dance/hack)** — run a whole project per branch or worktree without juggling ports.
-- **[fclt](https://github.com/hack-dance/fclt)** — inspect skills and MCP servers across coding agents, record what gets in their way, and review improvements.
-- **[Instructor JS](https://github.com/567-labs/instructor-js)** — get typed, schema-validated data back from language models.
-- **[island-ai](https://github.com/hack-dance/island-ai)** and **[schema-stream](https://github.com/hack-dance/schema-stream)** — build interfaces that can use structured model output before the stream finishes.
+- **Hack** gives each branch or worktree its own running project, so people and coding agents can build in parallel. [GitHub](https://github.com/hack-dance/hack) · [hack.foo](https://hack.foo/)
+- **fclt** turns lessons from real agent work into reviewable changes and checks whether they helped. [GitHub](https://github.com/hack-dance/fclt)
+- **Instructor JS** gives TypeScript apps typed, schema-validated model output. [GitHub](https://github.com/567-labs/instructor-js) · [Docs](https://js.useinstructor.com/)
+- **schema-stream** gives interfaces schema-checked partial JSON while it is still arriving. [GitHub](https://github.com/hack-dance/schema-stream) · [schema.stream](https://schema.stream/)
 
 ## Writing
 
 - **[Governing the Machine](https://www.hack.dance/writing/governing-the-machine)** — what changes about building software when code gets cheap.
 - **[Beyond Retrieval](https://www.hack.dance/writing/beliefs-should-decay)** — what a knowledge system should do when the world changes underneath it.
 
-[Studio website](https://www.hack.dance/) · [Contact](https://www.hack.dance/contact)
+[Studio website](https://www.hack.dance/) · [X / Twitter](https://x.com/dimitrikennedy) · [Contact](https://www.hack.dance/contact)
