@@ -14,4 +14,4 @@ I run [Hack Dance](https://www.hack.dance), where I design and build AI products
 - **[Governing the Machine](https://www.hack.dance/writing/governing-the-machine)** — what changes about building software when code gets cheap.
 - **[Beyond Retrieval](https://www.hack.dance/writing/beliefs-should-decay)** — what a knowledge system should do when the world changes underneath it.
 
-[Studio and selected work](https://www.hack.dance/oss) · [Contact](https://www.hack.dance/contact)
+[Studio website](https://www.hack.dance/) · [Contact](https://www.hack.dance/contact)
